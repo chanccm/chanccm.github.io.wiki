@@ -40,7 +40,18 @@ Create a cheat-sheet for everything that I reviewed below
         * How to iterate across groups?
       * How do I get unique values in a series? What is a series versus a dataframe?
       * How do I sort values?
-  * Review 
+  * Inferential Stats (refer to notes 02_Inferential_Stats)
+     * How to create 2D frequency tables
+     * Chi-Square test
+     * Fisher Exact test (what's the difference in comparison to Chi-Square?)
+     * How to compare distributions?
+       * T-tests
+       * Assumption on normality?  Above only works if the mean is normally distributed. According to central-limit-theorem, this will be true as long as enough sampes taken
+       * Non-parametric?
+       * ANOVA?
+       * Plot and calculate correlation
+  * Linear Regression (notes 03_Linear_Regression)
+     * Types of linear regression? 
 
   
 
