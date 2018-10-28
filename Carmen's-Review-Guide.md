@@ -1,3 +1,5 @@
+Create a cheat-sheet for everything that I reviewed below
+
 * Linux Cmd-Line [Bootcamp](http://rik.smith-unna.com/command_line_bootcamp)
 * Databases
   * SQL Review [w3Schools](https://www.w3schools.com/sql/default.asp)
@@ -6,7 +8,36 @@
     1. Create a local sqlite database (you shouldn't have to install anything. Run "sqlite3" in terminal. Google around for more info
     2. Connect to the database using Python
     3. Create a database for mini-Facebook. Think of the tables you need and the relationships between tables
-* 
+* Python Review
+  * How to create/add/remove from Python "collections" : list, tuple, set, dict
+  * List comprehension
+  * Looping through collections
+     * Loop through list
+     * Loop through dict (how do you get key and value?)
+  * How to define a function
+  * (Advanced- can leave for later) How to define classes in Python
+  * What is "pip"?
+    * Why use "pip"?
+    * How do I create a new virtual environment?
+    * How do I install new python libraries?
+* Datascience Review
+  * Pandas
+    * How to load CSV/Excel
+    * Data cleanup
+      * .describe()
+      * .query(), .loc(), .iloc()
+      * .value_counts(dropna=False)
+      * How to handle "na" values?
+      * How to check dtype of columns?
+      * How to convert to different data types? (eg. string->int)
+      * How to convert from string to a date?
+    * Analysis
+      * .groupBy()
+  
+    
+    * 
+
+  
 
   
 
