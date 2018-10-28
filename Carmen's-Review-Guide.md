@@ -52,6 +52,26 @@ Create a cheat-sheet for everything that I reviewed below
        * Plot and calculate correlation
   * Linear Regression (notes 03_Linear_Regression)
      * Types of linear regression? 
+     * OLS Regression
+       * What assumptions are required?
+     * How do we create a model and use it to predict?
+       * How to create with multiple predictors?
+       * What do the regression results mean? (eg. Df Residuals, R-squared <- look this up!)
+     * How to create polynomial regression?
+     * How do I make predictions with the model?
+     * Review non-linear models (eg. splines)
+  * Logistic Regression
+  * Poisson Regression
+  * Quantile Regression
+  * Machine Learning (in progress - refer to notes 08_Machine_learning)
+    * Terminology
+      * Variance, Bias, Overfitting
+      * Target, Inputs, Samples, Unsupervised vs Supervised, 
+      * Clustering
+      * Dimensionality Reduction
+      * Classification (Target discrete)
+      * Regression (Target continuous)
+    
 
   
 
