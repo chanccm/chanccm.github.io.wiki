@@ -27,15 +27,20 @@ Create a cheat-sheet for everything that I reviewed below
       * .describe()
       * .query(), .loc(), .iloc()
       * .value_counts(dropna=False)
+      * How do I change a column dataType to "category"? Why is it useful?
+      * How do I re-index?
+      * How to add and delete rows?
+      * How to detect dupes and drop them?
       * How to handle "na" values?
       * How to check dtype of columns?
       * How to convert to different data types? (eg. string->int)
       * How to convert from string to a date?
     * Analysis
       * .groupBy()
-  
-    
-    * 
+        * How to iterate across groups?
+      * How do I get unique values in a series? What is a series versus a dataframe?
+      * How do I sort values?
+  * Review 
 
   
 
